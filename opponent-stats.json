@@ -1,0 +1,22 @@
+[
+  { "opponent_vs": "Atalanta", "Gls_Allowed": 26, "Ast_Allowed": 18, "G-PK_Allowed": 25, "PK_Allowed": 1, "CrdY_Opp": 41, "CrdR_Opp": 2 },
+  { "opponent_vs": "Bologna", "Gls_Allowed": 33, "Ast_Allowed": 20, "G-PK_Allowed": 30, "PK_Allowed": 3, "CrdY_Opp": 59, "CrdR_Opp": 4 },
+  { "opponent_vs": "Cagliari", "Gls_Allowed": 41, "Ast_Allowed": 29, "G-PK_Allowed": 39, "PK_Allowed": 2, "CrdY_Opp": 52, "CrdR_Opp": 4 },
+  { "opponent_vs": "Como", "Gls_Allowed": 22, "Ast_Allowed": 10, "G-PK_Allowed": 18, "PK_Allowed": 4, "CrdY_Opp": 63, "CrdR_Opp": 3 },
+  { "opponent_vs": "Cremonese", "Gls_Allowed": 43, "Ast_Allowed": 32, "G-PK_Allowed": 40, "PK_Allowed": 3, "CrdY_Opp": 38, "CrdR_Opp": 1 },
+  { "opponent_vs": "Fiorentina", "Gls_Allowed": 42, "Ast_Allowed": 34, "G-PK_Allowed": 37, "PK_Allowed": 5, "CrdY_Opp": 67, "CrdR_Opp": 3 },
+  { "opponent_vs": "Genoa", "Gls_Allowed": 38, "Ast_Allowed": 20, "G-PK_Allowed": 32, "PK_Allowed": 6, "CrdY_Opp": 68, "CrdR_Opp": 5 },
+  { "opponent_vs": "Hellas Verona", "Gls_Allowed": 48, "Ast_Allowed": 35, "G-PK_Allowed": 46, "PK_Allowed": 2, "CrdY_Opp": 47, "CrdR_Opp": 0 },
+  { "opponent_vs": "Inter", "Gls_Allowed": 23, "Ast_Allowed": 18, "G-PK_Allowed": 21, "PK_Allowed": 2, "CrdY_Opp": 47, "CrdR_Opp": 3 },
+  { "opponent_vs": "Juventus", "Gls_Allowed": 26, "Ast_Allowed": 20, "G-PK_Allowed": 25, "PK_Allowed": 1, "CrdY_Opp": 64, "CrdR_Opp": 2 },
+  { "opponent_vs": "Lazio", "Gls_Allowed": 28, "Ast_Allowed": 19, "G-PK_Allowed": 25, "PK_Allowed": 3, "CrdY_Opp": 79, "CrdR_Opp": 3 },
+  { "opponent_vs": "Lecce", "Gls_Allowed": 38, "Ast_Allowed": 26, "G-PK_Allowed": 34, "PK_Allowed": 4, "CrdY_Opp": 47, "CrdR_Opp": 1 },
+  { "opponent_vs": "Milan", "Gls_Allowed": 21, "Ast_Allowed": 14, "G-PK_Allowed": 17, "PK_Allowed": 4, "CrdY_Opp": 57, "CrdR_Opp": 0 },
+  { "opponent_vs": "Napoli", "Gls_Allowed": 30, "Ast_Allowed": 18, "G-PK_Allowed": 24, "PK_Allowed": 6, "CrdY_Opp": 53, "CrdR_Opp": 4 },
+  { "opponent_vs": "Parma", "Gls_Allowed": 35, "Ast_Allowed": 22, "G-PK_Allowed": 31, "PK_Allowed": 4, "CrdY_Opp": 55, "CrdR_Opp": 8 },
+  { "opponent_vs": "Pisa", "Gls_Allowed": 48, "Ast_Allowed": 32, "G-PK_Allowed": 44, "PK_Allowed": 4, "CrdY_Opp": 52, "CrdR_Opp": 2 },
+  { "opponent_vs": "Roma", "Gls_Allowed": 23, "Ast_Allowed": 16, "G-PK_Allowed": 22, "PK_Allowed": 1, "CrdY_Opp": 64, "CrdR_Opp": 2 },
+  { "opponent_vs": "Sassuolo", "Gls_Allowed": 37, "Ast_Allowed": 21, "G-PK_Allowed": 33, "PK_Allowed": 4, "CrdY_Opp": 53, "CrdR_Opp": 1 },
+  { "opponent_vs": "Torino", "Gls_Allowed": 50, "Ast_Allowed": 38, "G-PK_Allowed": 46, "PK_Allowed": 4, "CrdY_Opp": 38, "CrdR_Opp": 0 },
+  { "opponent_vs": "Udinese", "Gls_Allowed": 41, "Ast_Allowed": 26, "G-PK_Allowed": 35, "PK_Allowed": 6, "CrdY_Opp": 52, "CrdR_Opp": 1 }
+]

@@ -1,0 +1,22 @@
+[
+  { "opponent_vs": "Atalanta", "Gls": 0.90, "Ast": 0.62, "G+A": 1.52, "G-PK": 0.86, "PK": 0.03, "CrdY": 1.41, "CrdR": 0.07 },
+  { "opponent_vs": "Bologna", "Gls": 1.14, "Ast": 0.69, "G+A": 1.83, "G-PK": 1.03, "PK": 0.10, "CrdY": 2.03, "CrdR": 0.14 },
+  { "opponent_vs": "Cagliari", "Gls": 1.41, "Ast": 1.00, "G+A": 2.41, "G-PK": 1.34, "PK": 0.07, "CrdY": 1.79, "CrdR": 0.14 },
+  { "opponent_vs": "Como", "Gls": 0.76, "Ast": 0.34, "G+A": 1.10, "G-PK": 0.62, "PK": 0.14, "CrdY": 2.17, "CrdR": 0.10 },
+  { "opponent_vs": "Cremonese", "Gls": 1.48, "Ast": 1.10, "G+A": 2.59, "G-PK": 1.38, "PK": 0.10, "CrdY": 1.31, "CrdR": 0.03 },
+  { "opponent_vs": "Fiorentina", "Gls": 1.45, "Ast": 1.17, "G+A": 2.62, "G-PK": 1.28, "PK": 0.17, "CrdY": 2.31, "CrdR": 0.10 },
+  { "opponent_vs": "Genoa", "Gls": 1.31, "Ast": 0.69, "G+A": 2.00, "G-PK": 1.10, "PK": 0.21, "CrdY": 2.34, "CrdR": 0.17 },
+  { "opponent_vs": "Hellas Verona", "Gls": 1.66, "Ast": 1.21, "G+A": 2.86, "G-PK": 1.59, "PK": 0.07, "CrdY": 1.62, "CrdR": 0.00 },
+  { "opponent_vs": "Inter", "Gls": 0.79, "Ast": 0.62, "G+A": 1.41, "G-PK": 0.72, "PK": 0.07, "CrdY": 1.62, "CrdR": 0.10 },
+  { "opponent_vs": "Juventus", "Gls": 0.90, "Ast": 0.69, "G+A": 1.59, "G-PK": 0.86, "PK": 0.03, "CrdY": 2.21, "CrdR": 0.07 },
+  { "opponent_vs": "Lazio", "Gls": 0.97, "Ast": 0.66, "G+A": 1.62, "G-PK": 0.86, "PK": 0.10, "CrdY": 2.72, "CrdR": 0.10 },
+  { "opponent_vs": "Lecce", "Gls": 1.31, "Ast": 0.90, "G+A": 2.21, "G-PK": 1.17, "PK": 0.14, "CrdY": 1.62, "CrdR": 0.03 },
+  { "opponent_vs": "Milan", "Gls": 0.72, "Ast": 0.48, "G+A": 1.21, "G-PK": 0.59, "PK": 0.14, "CrdY": 1.97, "CrdR": 0.00 },
+  { "opponent_vs": "Napoli", "Gls": 1.03, "Ast": 0.62, "G+A": 1.66, "G-PK": 0.83, "PK": 0.21, "CrdY": 1.83, "CrdR": 0.14 },
+  { "opponent_vs": "Parma", "Gls": 1.21, "Ast": 0.76, "G+A": 1.97, "G-PK": 1.07, "PK": 0.14, "CrdY": 1.90, "CrdR": 0.28 },
+  { "opponent_vs": "Pisa", "Gls": 1.66, "Ast": 1.10, "G+A": 2.76, "G-PK": 1.52, "PK": 0.14, "CrdY": 1.79, "CrdR": 0.07 },
+  { "opponent_vs": "Roma", "Gls": 0.79, "Ast": 0.55, "G+A": 1.34, "G-PK": 0.76, "PK": 0.03, "CrdY": 2.21, "CrdR": 0.07 },
+  { "opponent_vs": "Sassuolo", "Gls": 1.28, "Ast": 0.72, "G+A": 2.00, "G-PK": 1.14, "PK": 0.14, "CrdY": 1.83, "CrdR": 0.03 },
+  { "opponent_vs": "Torino", "Gls": 1.72, "Ast": 1.31, "G+A": 3.03, "G-PK": 1.59, "PK": 0.14, "CrdY": 1.31, "CrdR": 0.00 },
+  { "opponent_vs": "Udinese", "Gls": 1.41, "Ast": 0.90, "G+A": 2.31, "G-PK": 1.21, "PK": 0.21, "CrdY": 1.79, "CrdR": 0.03 }
+]

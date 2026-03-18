@@ -1,0 +1,22 @@
+[
+  { "squad_vs": "Atalanta", "CrdY": 41, "CrdR": 2, "2CrdY": 0, "Fls": 306, "Fld": 301, "Off": 45, "Crs": 469, "Int": 246, "TklW": 280, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Bologna", "CrdY": 59, "CrdR": 4, "2CrdY": 2, "Fls": 435, "Fld": 377, "Off": 69, "Crs": 405, "Int": 206, "TklW": 264, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Cagliari", "CrdY": 52, "CrdR": 4, "2CrdY": 2, "Fls": 439, "Fld": 419, "Off": 32, "Crs": 530, "Int": 217, "TklW": 245, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Como", "CrdY": 63, "CrdR": 3, "2CrdY": 1, "Fls": 365, "Fld": 386, "Off": 77, "Crs": 372, "Int": 278, "TklW": 282, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Cremonese", "CrdY": 38, "CrdR": 1, "2CrdY": 0, "Fls": 381, "Fld": 374, "Off": 56, "Crs": 621, "Int": 198, "TklW": 220, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Fiorentina", "CrdY": 67, "CrdR": 3, "2CrdY": 2, "Fls": 481, "Fld": 352, "Off": 23, "Crs": 514, "Int": 179, "TklW": 278, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Genoa", "CrdY": 68, "CrdR": 5, "2CrdY": 2, "Fls": 441, "Fld": 359, "Off": 47, "Crs": 536, "Int": 232, "TklW": 270, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Hellas Verona", "CrdY": 47, "CrdR": 0, "2CrdY": 0, "Fls": 263, "Fld": 439, "Off": 43, "Crs": 541, "Int": 215, "TklW": 231, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Inter", "CrdY": 47, "CrdR": 3, "2CrdY": 2, "Fls": 323, "Fld": 363, "Off": 43, "Crs": 377, "Int": 256, "TklW": 206, "PKwon": 3, "PKcon": 3, "OG": 3 },
+  { "squad_vs": "Juventus", "CrdY": 64, "CrdR": 2, "2CrdY": 1, "Fls": 306, "Fld": 340, "Off": 15, "Crs": 430, "Int": 281, "TklW": 251, "PKwon": 2, "PKcon": 2, "OG": 2 },
+  { "squad_vs": "Lazio", "CrdY": 79, "CrdR": 3, "2CrdY": 1, "Fls": 449, "Fld": 276, "Off": 43, "Crs": 518, "Int": 205, "TklW": 260, "PKwon": 2, "PKcon": 2, "OG": 2 },
+  { "squad_vs": "Lecce", "CrdY": 47, "CrdR": 1, "2CrdY": 0, "Fls": 411, "Fld": 347, "Off": 58, "Crs": 556, "Int": 216, "TklW": 320, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Milan", "CrdY": 57, "CrdR": 0, "2CrdY": 0, "Fls": 346, "Fld": 271, "Off": 31, "Crs": 602, "Int": 229, "TklW": 269, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Napoli", "CrdY": 53, "CrdR": 4, "2CrdY": 2, "Fls": 375, "Fld": 320, "Off": 32, "Crs": 388, "Int": 253, "TklW": 307, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Parma", "CrdY": 55, "CrdR": 8, "2CrdY": 0, "Fls": 404, "Fld": 294, "Off": 62, "Crs": 660, "Int": 204, "TklW": 245, "PKwon": 2, "PKcon": 2, "OG": 2 },
+  { "squad_vs": "Pisa", "CrdY": 52, "CrdR": 2, "2CrdY": 2, "Fls": 342, "Fld": 362, "Off": 39, "Crs": 582, "Int": 161, "TklW": 252, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Roma", "CrdY": 64, "CrdR": 2, "2CrdY": 0, "Fls": 418, "Fld": 401, "Off": 45, "Crs": 347, "Int": 257, "TklW": 320, "PKwon": 0, "PKcon": 0, "OG": 0 },
+  { "squad_vs": "Sassuolo", "CrdY": 53, "CrdR": 1, "2CrdY": 1, "Fls": 388, "Fld": 331, "Off": 45, "Crs": 580, "Int": 200, "TklW": 294, "PKwon": 1, "PKcon": 1, "OG": 1 },
+  { "squad_vs": "Torino", "CrdY": 38, "CrdR": 0, "2CrdY": 0, "Fls": 306, "Fld": 397, "Off": 39, "Crs": 492, "Int": 201, "TklW": 222, "PKwon": 2, "PKcon": 2, "OG": 2 },
+  { "squad_vs": "Udinese", "CrdY": 52, "CrdR": 1, "2CrdY": 0, "Fls": 348, "Fld": 370, "Off": 54, "Crs": 546, "Int": 205, "TklW": 287, "PKwon": 0, "PKcon": 0, "OG": 0 }
+]

@@ -1,0 +1,22 @@
+[
+  { "squad": "Atalanta", "Gls": 1.38, "Ast": 0.90, "G+A": 2.28, "G-PK": 1.28, "PK": 0.10, "CrdY": 1.59, "CrdR": 0.07 },
+  { "squad": "Bologna", "Gls": 1.28, "Ast": 0.86, "G+A": 2.14, "G-PK": 1.14, "PK": 0.14, "CrdY": 1.93, "CrdR": 0.17 },
+  { "squad": "Cagliari", "Gls": 1.07, "Ast": 0.93, "G+A": 2.00, "G-PK": 1.03, "PK": 0.03, "CrdY": 2.45, "CrdR": 0.07 },
+  { "squad": "Como", "Gls": 1.62, "Ast": 1.24, "G+A": 2.86, "G-PK": 1.52, "PK": 0.10, "CrdY": 2.17, "CrdR": 0.10 },
+  { "squad": "Cremonese", "Gls": 0.79, "Ast": 0.62, "G+A": 1.41, "G-PK": 0.72, "PK": 0.07, "CrdY": 2.03, "CrdR": 0.07 },
+  { "squad": "Fiorentina", "Gls": 1.14, "Ast": 0.62, "G+A": 1.76, "G-PK": 0.93, "PK": 0.21, "CrdY": 2.24, "CrdR": 0.03 },
+  { "squad": "Genoa", "Gls": 1.24, "Ast": 0.62, "G+A": 1.86, "G-PK": 1.10, "PK": 0.14, "CrdY": 1.83, "CrdR": 0.07 },
+  { "squad": "Hellas Verona", "Gls": 0.72, "Ast": 0.45, "G+A": 1.17, "G-PK": 0.62, "PK": 0.10, "CrdY": 2.24, "CrdR": 0.10 },
+  { "squad": "Inter", "Gls": 2.14, "Ast": 1.62, "G+A": 3.76, "G-PK": 1.97, "PK": 0.17, "CrdY": 1.66, "CrdR": 0.00 },
+  { "squad": "Juventus", "Gls": 1.69, "Ast": 1.14, "G+A": 2.83, "G-PK": 1.62, "PK": 0.07, "CrdY": 1.21, "CrdR": 0.07 },
+  { "squad": "Lazio", "Gls": 0.93, "Ast": 0.62, "G+A": 1.55, "G-PK": 0.79, "PK": 0.14, "CrdY": 2.03, "CrdR": 0.24 },
+  { "squad": "Lecce", "Gls": 0.72, "Ast": 0.48, "G+A": 1.21, "G-PK": 0.69, "PK": 0.03, "CrdY": 1.69, "CrdR": 0.07 },
+  { "squad": "Milan", "Gls": 1.52, "Ast": 1.07, "G+A": 2.59, "G-PK": 1.34, "PK": 0.17, "CrdY": 1.59, "CrdR": 0.07 },
+  { "squad": "Napoli", "Gls": 1.55, "Ast": 1.07, "G+A": 2.62, "G-PK": 1.41, "PK": 0.14, "CrdY": 1.38, "CrdR": 0.07 },
+  { "squad": "Parma", "Gls": 0.66, "Ast": 0.38, "G+A": 1.03, "G-PK": 0.59, "PK": 0.07, "CrdY": 1.79, "CrdR": 0.14 },
+  { "squad": "Pisa", "Gls": 0.76, "Ast": 0.38, "G+A": 1.14, "G-PK": 0.55, "PK": 0.21, "CrdY": 2.00, "CrdR": 0.10 },
+  { "squad": "Roma", "Gls": 1.34, "Ast": 0.86, "G+A": 2.21, "G-PK": 1.21, "PK": 0.14, "CrdY": 1.90, "CrdR": 0.07 },
+  { "squad": "Sassuolo", "Gls": 1.17, "Ast": 0.90, "G+A": 2.07, "G-PK": 1.10, "PK": 0.07, "CrdY": 2.21, "CrdR": 0.10 },
+  { "squad": "Torino", "Gls": 1.03, "Ast": 0.62, "G+A": 1.66, "G-PK": 0.93, "PK": 0.10, "CrdY": 2.00, "CrdR": 0.03 },
+  { "squad": "Udinese", "Gls": 1.14, "Ast": 0.76, "G+A": 1.90, "G-PK": 0.97, "PK": 0.17, "CrdY": 1.86, "CrdR": 0.03 }
+]

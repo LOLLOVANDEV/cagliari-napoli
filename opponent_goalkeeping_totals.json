@@ -1,0 +1,22 @@
+[
+  { "opponent_vs": "Atalanta", "GA": 41, "SoTA": 130, "Saves": 92, "Save%": 70.8, "CS": 5, "PKatt": 3 },
+  { "opponent_vs": "Bologna", "GA": 38, "SoTA": 106, "Saves": 72, "Save%": 67.9, "CS": 7, "PKatt": 5 },
+  { "opponent_vs": "Cagliari", "GA": 31, "SoTA": 98, "Saves": 68, "Save%": 69.4, "CS": 10, "PKatt": 1 },
+  { "opponent_vs": "Como", "GA": 48, "SoTA": 140, "Saves": 98, "Save%": 67.9, "CS": 7, "PKatt": 6 },
+  { "opponent_vs": "Cremonese", "GA": 23, "SoTA": 90, "Saves": 68, "Save%": 76.7, "CS": 14, "PKatt": 2 },
+  { "opponent_vs": "Fiorentina", "GA": 39, "SoTA": 102, "Saves": 69, "Save%": 67.6, "CS": 8, "PKatt": 6 },
+  { "opponent_vs": "Genoa", "GA": 39, "SoTA": 110, "Saves": 76, "Save%": 68.2, "CS": 9, "PKatt": 7 },
+  { "opponent_vs": "Hellas Verona", "GA": 22, "SoTA": 101, "Saves": 82, "Save%": 81.2, "CS": 14, "PKatt": 3 },
+  { "opponent_vs": "Inter", "GA": 65, "SoTA": 166, "Saves": 107, "Save%": 63.9, "CS": 2, "PKatt": 6 },
+  { "opponent_vs": "Juventus", "GA": 51, "SoTA": 172, "Saves": 124, "Save%": 71.5, "CS": 6, "PKatt": 4 },
+  { "opponent_vs": "Lazio", "GA": 29, "SoTA": 107, "Saves": 81, "Save%": 76.6, "CS": 14, "PKatt": 4 },
+  { "opponent_vs": "Lecce", "GA": 21, "SoTA": 68, "Saves": 48, "Save%": 70.6, "CS": 14, "PKatt": 2 },
+  { "opponent_vs": "Milan", "GA": 44, "SoTA": 125, "Saves": 86, "Save%": 68.8, "CS": 3, "PKatt": 7 },
+  { "opponent_vs": "Napoli", "GA": 45, "SoTA": 136, "Saves": 95, "Save%": 69.9, "CS": 6, "PKatt": 4 },
+  { "opponent_vs": "Parma", "GA": 21, "SoTA": 85, "Saves": 64, "Save%": 77.6, "CS": 13, "PKatt": 2 },
+  { "opponent_vs": "Pisa", "GA": 23, "SoTA": 73, "Saves": 57, "Save%": 76.7, "CS": 15, "PKatt": 7 },
+  { "opponent_vs": "Roma", "GA": 39, "SoTA": 126, "Saves": 92, "Save%": 72.2, "CS": 7, "PKatt": 5 },
+  { "opponent_vs": "Sassuolo", "GA": 35, "SoTA": 105, "Saves": 74, "Save%": 68.6, "CS": 10, "PKatt": 4 },
+  { "opponent_vs": "Torino", "GA": 32, "SoTA": 117, "Saves": 90, "Save%": 75.2, "CS": 9, "PKatt": 5 },
+  { "opponent_vs": "Udinese", "GA": 33, "SoTA": 100, "Saves": 72, "Save%": 72.0, "CS": 7, "PKatt": 5 }
+]

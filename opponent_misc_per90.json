@@ -1,0 +1,22 @@
+[
+  { "squad_vs": "Atalanta", "CrdY": 1.41, "CrdR": 0.07, "2CrdY": 0.00, "Fls": 10.6, "Fld": 10.4, "Off": 1.55, "Crs": 16.2, "Int": 8.48, "TklW": 9.66, "OG": 0.00 },
+  { "squad_vs": "Bologna", "CrdY": 2.03, "CrdR": 0.14, "2CrdY": 0.07, "Fls": 15.0, "Fld": 13.0, "Off": 2.38, "Crs": 14.0, "Int": 7.10, "TklW": 9.10, "OG": 0.03 },
+  { "squad_vs": "Cagliari", "CrdY": 1.79, "CrdR": 0.14, "2CrdY": 0.07, "Fls": 15.1, "Fld": 14.4, "Off": 1.10, "Crs": 18.3, "Int": 7.48, "TklW": 8.45, "OG": 0.00 },
+  { "squad_vs": "Como", "CrdY": 2.17, "CrdR": 0.10, "2CrdY": 0.03, "Fls": 12.6, "Fld": 13.3, "Off": 2.66, "Crs": 12.8, "Int": 9.59, "TklW": 9.72, "OG": 0.03 },
+  { "squad_vs": "Cremonese", "CrdY": 1.31, "CrdR": 0.03, "2CrdY": 0.00, "Fls": 13.1, "Fld": 12.9, "Off": 1.93, "Crs": 21.4, "Int": 6.83, "TklW": 7.59, "OG": 0.00 },
+  { "squad_vs": "Fiorentina", "CrdY": 2.31, "CrdR": 0.10, "2CrdY": 0.07, "Fls": 16.6, "Fld": 12.1, "Off": 0.79, "Crs": 17.7, "Int": 6.17, "TklW": 9.59, "OG": 0.03 },
+  { "squad_vs": "Genoa", "CrdY": 2.34, "CrdR": 0.17, "2CrdY": 0.07, "Fls": 15.2, "Fld": 12.4, "Off": 1.62, "Crs": 18.5, "Int": 8.00, "TklW": 9.31, "OG": 0.00 },
+  { "squad_vs": "Hellas Verona", "CrdY": 1.62, "CrdR": 0.00, "2CrdY": 0.00, "Fls": 9.07, "Fld": 15.1, "Off": 1.48, "Crs": 18.7, "Int": 7.41, "TklW": 7.97, "OG": 0.03 },
+  { "squad_vs": "Inter", "CrdY": 1.62, "CrdR": 0.10, "2CrdY": 0.07, "Fls": 11.1, "Fld": 12.5, "Off": 1.48, "Crs": 13.0, "Int": 8.83, "TklW": 7.10, "OG": 0.10 },
+  { "squad_vs": "Juventus", "CrdY": 2.21, "CrdR": 0.07, "2CrdY": 0.03, "Fls": 10.6, "Fld": 11.7, "Off": 0.52, "Crs": 14.8, "Int": 9.69, "TklW": 8.66, "OG": 0.07 },
+  { "squad_vs": "Lazio", "CrdY": 2.72, "CrdR": 0.10, "2CrdY": 0.03, "Fls": 15.5, "Fld": 9.52, "Off": 1.48, "Crs": 17.9, "Int": 7.07, "TklW": 8.97, "OG": 0.07 },
+  { "squad_vs": "Lecce", "CrdY": 1.62, "CrdR": 0.03, "2CrdY": 0.00, "Fls": 14.2, "Fld": 12.0, "Off": 2.00, "Crs": 19.2, "Int": 7.45, "TklW": 11.0, "OG": 0.00 },
+  { "squad_vs": "Milan", "CrdY": 1.97, "CrdR": 0.00, "2CrdY": 0.00, "Fls": 11.9, "Fld": 9.34, "Off": 1.07, "Crs": 20.8, "Int": 7.90, "TklW": 9.28, "OG": 0.00 },
+  { "squad_vs": "Napoli", "CrdY": 1.83, "CrdR": 0.14, "2CrdY": 0.07, "Fls": 12.9, "Fld": 11.0, "Off": 1.10, "Crs": 13.4, "Int": 8.72, "TklW": 10.6, "OG": 0.00 },
+  { "squad_vs": "Parma", "CrdY": 1.90, "CrdR": 0.28, "2CrdY": 0.00, "Fls": 13.9, "Fld": 10.1, "Off": 2.14, "Crs": 22.8, "Int": 7.03, "TklW": 8.45, "OG": 0.07 },
+  { "squad_vs": "Pisa", "CrdY": 1.79, "CrdR": 0.07, "2CrdY": 0.07, "Fls": 11.8, "Fld": 12.5, "Off": 1.34, "Crs": 20.1, "Int": 5.55, "TklW": 8.69, "OG": 0.03 },
+  { "squad_vs": "Roma", "CrdY": 2.21, "CrdR": 0.07, "2CrdY": 0.00, "Fls": 14.4, "Fld": 13.8, "Off": 1.55, "Crs": 12.0, "Int": 8.86, "TklW": 11.0, "OG": 0.00 },
+  { "squad_vs": "Sassuolo", "CrdY": 1.83, "CrdR": 0.03, "2CrdY": 0.03, "Fls": 13.4, "Fld": 11.4, "Off": 1.55, "Crs": 20.0, "Int": 6.90, "TklW": 10.1, "OG": 0.03 },
+  { "squad_vs": "Torino", "CrdY": 1.31, "CrdR": 0.00, "2CrdY": 0.00, "Fls": 10.6, "Fld": 13.7, "Off": 1.34, "Crs": 17.0, "Int": 6.93, "TklW": 7.66, "OG": 0.07 },
+  { "squad_vs": "Udinese", "CrdY": 1.79, "CrdR": 0.03, "2CrdY": 0.00, "Fls": 12.0, "Fld": 12.8, "Off": 1.86, "Crs": 18.8, "Int": 7.07, "TklW": 9.90, "OG": 0.00 }
+]

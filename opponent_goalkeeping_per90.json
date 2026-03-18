@@ -1,0 +1,22 @@
+[
+  { "opponent_vs": "Atalanta", "GA": 1.41, "SoTA": 4.48, "Saves": 3.17, "Save%": 70.8, "CS": 0.17, "PKatt": 0.10 },
+  { "opponent_vs": "Bologna", "GA": 1.31, "SoTA": 3.66, "Saves": 2.48, "Save%": 67.9, "CS": 0.24, "PKatt": 0.17 },
+  { "opponent_vs": "Cagliari", "GA": 1.07, "SoTA": 3.38, "Saves": 2.34, "Save%": 69.4, "CS": 0.34, "PKatt": 0.03 },
+  { "opponent_vs": "Como", "GA": 1.66, "SoTA": 4.83, "Saves": 3.38, "Save%": 67.9, "CS": 0.24, "PKatt": 0.21 },
+  { "opponent_vs": "Cremonese", "GA": 0.79, "SoTA": 3.10, "Saves": 2.34, "Save%": 76.7, "CS": 0.48, "PKatt": 0.07 },
+  { "opponent_vs": "Fiorentina", "GA": 1.35, "SoTA": 3.52, "Saves": 2.38, "Save%": 67.6, "CS": 0.28, "PKatt": 0.21 },
+  { "opponent_vs": "Genoa", "GA": 1.35, "SoTA": 3.79, "Saves": 2.62, "Save%": 68.2, "CS": 0.31, "PKatt": 0.24 },
+  { "opponent_vs": "Hellas Verona", "GA": 0.76, "SoTA": 3.48, "Saves": 2.83, "Save%": 81.2, "CS": 0.48, "PKatt": 0.10 },
+  { "opponent_vs": "Inter", "GA": 2.24, "SoTA": 5.72, "Saves": 3.69, "Save%": 63.9, "CS": 0.07, "PKatt": 0.21 },
+  { "opponent_vs": "Juventus", "GA": 1.76, "SoTA": 5.93, "Saves": 4.28, "Save%": 71.5, "CS": 0.21, "PKatt": 0.14 },
+  { "opponent_vs": "Lazio", "GA": 1.00, "SoTA": 3.69, "Saves": 2.79, "Save%": 76.6, "CS": 0.48, "PKatt": 0.14 },
+  { "opponent_vs": "Lecce", "GA": 0.72, "SoTA": 2.34, "Saves": 1.66, "Save%": 70.6, "CS": 0.48, "PKatt": 0.07 },
+  { "opponent_vs": "Milan", "GA": 1.52, "SoTA": 4.31, "Saves": 2.97, "Save%": 68.8, "CS": 0.10, "PKatt": 0.24 },
+  { "opponent_vs": "Napoli", "GA": 1.55, "SoTA": 4.69, "Saves": 3.28, "Save%": 69.9, "CS": 0.21, "PKatt": 0.14 },
+  { "opponent_vs": "Parma", "GA": 0.72, "SoTA": 2.93, "Saves": 2.21, "Save%": 77.6, "CS": 0.45, "PKatt": 0.07 },
+  { "opponent_vs": "Pisa", "GA": 0.79, "SoTA": 2.52, "Saves": 1.97, "Save%": 76.7, "CS": 0.52, "PKatt": 0.24 },
+  { "opponent_vs": "Roma", "GA": 1.34, "SoTA": 4.34, "Saves": 3.17, "Save%": 72.2, "CS": 0.24, "PKatt": 0.17 },
+  { "opponent_vs": "Sassuolo", "GA": 1.21, "SoTA": 3.62, "Saves": 2.55, "Save%": 68.6, "CS": 0.34, "PKatt": 0.14 },
+  { "opponent_vs": "Torino", "GA": 1.10, "SoTA": 4.03, "Saves": 3.10, "Save%": 75.2, "CS": 0.31, "PKatt": 0.17 },
+  { "opponent_vs": "Udinese", "GA": 1.14, "SoTA": 3.45, "Saves": 2.48, "Save%": 72.0, "CS": 0.24, "PKatt": 0.17 }
+]

@@ -1,0 +1,22 @@
+[
+  { "squad_vs": "Atalanta", "#Pl": 24, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 79, "Compl": 180, "Subs": 139, "Mn/Sub": 22, "onG": 27, "onGA": 40, "+/-": -13, "+/-90": -0.45 },
+  { "squad_vs": "Bologna", "#Pl": 29, "Age": 27.2, "90s": 29.0, "Starts": 319, "Mn/Start": 79, "Compl": 180, "Subs": 135, "Mn/Sub": 23, "onG": 34, "onGA": 38, "+/-": -4, "+/-90": -0.14 },
+  { "squad_vs": "Cagliari", "#Pl": 29, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 178, "Subs": 137, "Mn/Sub": 21, "onG": 41, "onGA": 31, "+/-": 10, "+/-90": 0.34 },
+  { "squad_vs": "Como", "#Pl": 24, "Age": 27.2, "90s": 29.0, "Starts": 319, "Mn/Start": 80, "Compl": 186, "Subs": 132, "Mn/Sub": 21, "onG": 22, "onGA": 48, "+/-": -26, "+/-90": -0.90 },
+  { "squad_vs": "Cremonese", "#Pl": 31, "Age": 27.2, "90s": 29.0, "Starts": 319, "Mn/Start": 80, "Compl": 185, "Subs": 134, "Mn/Sub": 22, "onG": 44, "onGA": 23, "+/-": 21, "+/-90": 0.72 },
+  { "squad_vs": "Fiorentina", "#Pl": 30, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 184, "Subs": 134, "Mn/Sub": 23, "onG": 43, "onGA": 34, "+/-": 9, "+/-90": 0.31 },
+  { "squad_vs": "Genoa", "#Pl": 31, "Age": 27.4, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 180, "Subs": 135, "Mn/Sub": 22, "onG": 40, "onGA": 36, "+/-": 4, "+/-90": 0.14 },
+  { "squad_vs": "Hellas Verona", "#Pl": 34, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 184, "Subs": 135, "Mn/Sub": 20, "onG": 51, "onGA": 22, "+/-": 29, "+/-90": 1.00 },
+  { "squad_vs": "Inter", "#Pl": 25, "Age": 27.4, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 184, "Subs": 132, "Mn/Sub": 23, "onG": 23, "onGA": 65, "+/-": -42, "+/-90": -1.45 },
+  { "squad_vs": "Juventus", "#Pl": 26, "Age": 27.4, "90s": 29.0, "Starts": 319, "Mn/Start": 82, "Compl": 192, "Subs": 126, "Mn/Sub": 21, "onG": 28, "onGA": 51, "+/-": -23, "+/-90": -0.79 },
+  { "squad_vs": "Lazio", "#Pl": 28, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 80, "Compl": 185, "Subs": 133, "Mn/Sub": 21, "onG": 28, "onGA": 29, "+/-": -1, "+/-90": -0.03 },
+  { "squad_vs": "Lecce", "#Pl": 30, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 184, "Subs": 137, "Mn/Sub": 22, "onG": 39, "onGA": 21, "+/-": 18, "+/-90": 0.62 },
+  { "squad_vs": "Milan", "#Pl": 26, "Age": 27.2, "90s": 29.0, "Starts": 319, "Mn/Start": 83, "Compl": 184, "Subs": 135, "Mn/Sub": 20, "onG": 21, "onGA": 44, "+/-": -23, "+/-90": -0.79 },
+  { "squad_vs": "Napoli", "#Pl": 28, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 82, "Compl": 173, "Subs": 142, "Mn/Sub": 21, "onG": 30, "onGA": 45, "+/-": -15, "+/-90": -0.52 },
+  { "squad_vs": "Parma", "#Pl": 30, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 179, "Subs": 135, "Mn/Sub": 21, "onG": 36, "onGA": 21, "+/-": 15, "+/-90": 0.52 },
+  { "squad_vs": "Pisa", "#Pl": 34, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 79, "Compl": 185, "Subs": 134, "Mn/Sub": 22, "onG": 49, "onGA": 23, "+/-": 26, "+/-90": 0.90 },
+  { "squad_vs": "Roma", "#Pl": 29, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 182, "Subs": 137, "Mn/Sub": 21, "onG": 23, "onGA": 39, "+/-": -16, "+/-90": -0.55 },
+  { "squad_vs": "Sassuolo", "#Pl": 31, "Age": 27.4, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 179, "Subs": 139, "Mn/Sub": 22, "onG": 39, "onGA": 35, "+/-": 4, "+/-90": 0.14 },
+  { "squad_vs": "Torino", "#Pl": 30, "Age": 27.1, "90s": 29.0, "Starts": 319, "Mn/Start": 80, "Compl": 181, "Subs": 139, "Mn/Sub": 22, "onG": 50, "onGA": 32, "+/-": 18, "+/-90": 0.62 },
+  { "squad_vs": "Udinese", "#Pl": 29, "Age": 27.3, "90s": 29.0, "Starts": 319, "Mn/Start": 81, "Compl": 181, "Subs": 137, "Mn/Sub": 20, "onG": 42, "onGA": 33, "+/-": 9, "+/-90": 0.31 }
+]

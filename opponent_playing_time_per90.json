@@ -1,0 +1,22 @@
+[
+  { "squad_vs": "Atalanta", "Starts90": 11.0, "Mn/Start": 79, "Compl90": 6.21, "Subs90": 4.79, "Mn/Sub": 22, "onG90": 0.93, "onGA90": 1.38, "+/-90": -0.45 },
+  { "squad_vs": "Bologna", "Starts90": 11.0, "Mn/Start": 79, "Compl90": 6.21, "Subs90": 4.66, "Mn/Sub": 23, "onG90": 1.17, "onGA90": 1.31, "+/-90": -0.14 },
+  { "squad_vs": "Cagliari", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.14, "Subs90": 4.72, "Mn/Sub": 21, "onG90": 1.41, "onGA90": 1.07, "+/-90": 0.34 },
+  { "squad_vs": "Como", "Starts90": 11.0, "Mn/Start": 80, "Compl90": 6.41, "Subs90": 4.55, "Mn/Sub": 21, "onG90": 0.76, "onGA90": 1.66, "+/-90": -0.90 },
+  { "squad_vs": "Cremonese", "Starts90": 11.0, "Mn/Start": 80, "Compl90": 6.38, "Subs90": 4.62, "Mn/Sub": 22, "onG90": 1.52, "onGA90": 0.79, "+/-90": 0.72 },
+  { "squad_vs": "Fiorentina", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.34, "Subs90": 4.62, "Mn/Sub": 23, "onG90": 1.48, "onGA90": 1.17, "+/-90": 0.31 },
+  { "squad_vs": "Genoa", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.21, "Subs90": 4.66, "Mn/Sub": 22, "onG90": 1.38, "onGA90": 1.24, "+/-90": 0.14 },
+  { "squad_vs": "Hellas Verona", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.34, "Subs90": 4.66, "Mn/Sub": 20, "onG90": 1.76, "onGA90": 0.76, "+/-90": 1.00 },
+  { "squad_vs": "Inter", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.34, "Subs90": 4.55, "Mn/Sub": 23, "onG90": 0.79, "onGA90": 2.24, "+/-90": -1.45 },
+  { "squad_vs": "Juventus", "Starts90": 11.0, "Mn/Start": 82, "Compl90": 6.62, "Subs90": 4.34, "Mn/Sub": 21, "onG90": 0.97, "onGA90": 1.76, "+/-90": -0.79 },
+  { "squad_vs": "Lazio", "Starts90": 11.0, "Mn/Start": 80, "Compl90": 6.38, "Subs90": 4.59, "Mn/Sub": 21, "onG90": 0.97, "onGA90": 1.00, "+/-90": -0.03 },
+  { "squad_vs": "Lecce", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.34, "Subs90": 4.72, "Mn/Sub": 22, "onG90": 1.34, "onGA90": 0.72, "+/-90": 0.62 },
+  { "squad_vs": "Milan", "Starts90": 11.0, "Mn/Start": 83, "Compl90": 6.34, "Subs90": 4.66, "Mn/Sub": 20, "onG90": 0.72, "onGA90": 1.52, "+/-90": -0.79 },
+  { "squad_vs": "Napoli", "Starts90": 11.0, "Mn/Start": 82, "Compl90": 5.97, "Subs90": 4.90, "Mn/Sub": 21, "onG90": 1.03, "onGA90": 1.55, "+/-90": -0.52 },
+  { "squad_vs": "Parma", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.17, "Subs90": 4.66, "Mn/Sub": 21, "onG90": 1.24, "onGA90": 0.72, "+/-90": 0.52 },
+  { "squad_vs": "Pisa", "Starts90": 11.0, "Mn/Start": 79, "Compl90": 6.38, "Subs90": 4.62, "Mn/Sub": 22, "onG90": 1.69, "onGA90": 0.79, "+/-90": 0.90 },
+  { "squad_vs": "Roma", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.28, "Subs90": 4.72, "Mn/Sub": 21, "onG90": 0.79, "onGA90": 1.34, "+/-90": -0.55 },
+  { "squad_vs": "Sassuolo", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.17, "Subs90": 4.79, "Mn/Sub": 22, "onG90": 1.34, "onGA90": 1.21, "+/-90": 0.14 },
+  { "squad_vs": "Torino", "Starts90": 11.0, "Mn/Start": 80, "Compl90": 6.24, "Subs90": 4.79, "Mn/Sub": 22, "onG90": 1.72, "onGA90": 1.10, "+/-90": 0.62 },
+  { "squad_vs": "Udinese", "Starts90": 11.0, "Mn/Start": 81, "Compl90": 6.24, "Subs90": 4.72, "Mn/Sub": 20, "onG90": 1.45, "onGA90": 1.14, "+/-90": 0.31 }
+]

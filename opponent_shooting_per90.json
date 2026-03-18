@@ -1,0 +1,22 @@
+[
+  { "squad_vs": "Atalanta", "Gls_allowed90": 0.90, "Sh90": 11.8, "SoT90": 3.93, "SoT%": 33.4, "G/Sh": 0.07, "G/SoT": 0.22, "PK90": 0.03, "PKatt90": 0.10 },
+  { "squad_vs": "Bologna", "Gls_allowed90": 1.14, "Sh90": 10.4, "SoT90": 3.93, "SoT%": 37.9, "G/Sh": 0.10, "G/SoT": 0.26, "PK90": 0.10, "PKatt90": 0.10 },
+  { "squad_vs": "Cagliari", "Gls_allowed90": 1.41, "Sh90": 13.1, "SoT90": 4.83, "SoT%": 36.7, "G/Sh": 0.10, "G/SoT": 0.28, "PK90": 0.07, "PKatt90": 0.07 },
+  { "squad_vs": "Como", "Gls_allowed90": 0.76, "Sh90": 9.17, "SoT90": 3.34, "SoT%": 36.5, "G/Sh": 0.07, "G/SoT": 0.19, "PK90": 0.14, "PKatt90": 0.17 },
+  { "squad_vs": "Cremonese", "Gls_allowed90": 1.48, "Sh90": 16.9, "SoT90": 5.59, "SoT%": 33.0, "G/Sh": 0.08, "G/SoT": 0.25, "PK90": 0.10, "PKatt90": 0.14 },
+  { "squad_vs": "Fiorentina", "Gls_allowed90": 1.45, "Sh90": 12.9, "SoT90": 4.45, "SoT%": 34.6, "G/Sh": 0.10, "G/SoT": 0.29, "PK90": 0.17, "PKatt90": 0.21 },
+  { "squad_vs": "Genoa", "Gls_allowed90": 1.31, "Sh90": 13.0, "SoT90": 4.24, "SoT%": 32.5, "G/Sh": 0.08, "G/SoT": 0.26, "PK90": 0.21, "PKatt90": 0.21 },
+  { "squad_vs": "Hellas Verona", "Gls_allowed90": 1.66, "Sh90": 13.5, "SoT90": 4.31, "SoT%": 31.9, "G/Sh": 0.12, "G/SoT": 0.37, "PK90": 0.07, "PKatt90": 0.14 },
+  { "squad_vs": "Inter", "Gls_allowed90": 0.79, "Sh90": 8.14, "SoT90": 2.69, "SoT%": 33.1, "G/Sh": 0.09, "G/SoT": 0.27, "PK90": 0.07, "PKatt90": 0.07 },
+  { "squad_vs": "Juventus", "Gls_allowed90": 0.90, "Sh90": 10.2, "SoT90": 2.90, "SoT%": 28.4, "G/Sh": 0.08, "G/SoT": 0.30, "PK90": 0.03, "PKatt90": 0.07 },
+  { "squad_vs": "Lazio", "Gls_allowed90": 0.97, "Sh90": 13.7, "SoT90": 4.28, "SoT%": 31.2, "G/Sh": 0.06, "G/SoT": 0.20, "PK90": 0.10, "PKatt90": 0.14 },
+  { "squad_vs": "Lecce", "Gls_allowed90": 1.31, "Sh90": 13.0, "SoT90": 4.28, "SoT%": 33.0, "G/Sh": 0.09, "G/SoT": 0.27, "PK90": 0.14, "PKatt90": 0.21 },
+  { "squad_vs": "Milan", "Gls_allowed90": 0.72, "Sh90": 10.9, "SoT90": 3.31, "SoT%": 30.4, "G/Sh": 0.05, "G/SoT": 0.18, "PK90": 0.14, "PKatt90": 0.24 },
+  { "squad_vs": "Napoli", "Gls_allowed90": 1.03, "Sh90": 10.8, "SoT90": 3.00, "SoT%": 27.9, "G/Sh": 0.08, "G/SoT": 0.28, "PK90": 0.21, "PKatt90": 0.28 },
+  { "squad_vs": "Parma", "Gls_allowed90": 1.21, "Sh90": 14.5, "SoT90": 4.31, "SoT%": 29.8, "G/Sh": 0.07, "G/SoT": 0.25, "PK90": 0.14, "PKatt90": 0.17 },
+  { "squad_vs": "Pisa", "Gls_allowed90": 1.66, "Sh90": 15.3, "SoT90": 4.59, "SoT%": 30.0, "G/Sh": 0.10, "G/SoT": 0.33, "PK90": 0.14, "PKatt90": 0.17 },
+  { "squad_vs": "Roma", "Gls_allowed90": 0.79, "Sh90": 9.97, "SoT90": 3.72, "SoT%": 37.4, "G/Sh": 0.08, "G/SoT": 0.20, "PK90": 0.03, "PKatt90": 0.03 },
+  { "squad_vs": "Sassuolo", "Gls_allowed90": 1.28, "Sh90": 14.4, "SoT90": 5.10, "SoT%": 35.3, "G/Sh": 0.08, "G/SoT": 0.22, "PK90": 0.14, "PKatt90": 0.14 },
+  { "squad_vs": "Torino", "Gls_allowed90": 1.72, "Sh90": 13.7, "SoT90": 4.41, "SoT%": 32.3, "G/Sh": 0.12, "G/SoT": 0.36, "PK90": 0.14, "PKatt90": 0.14 },
+  { "squad_vs": "Udinese", "Gls_allowed90": 1.41, "Sh90": 13.0, "SoT90": 4.07, "SoT%": 31.3, "G/Sh": 0.09, "G/SoT": 0.30, "PK90": 0.21, "PKatt90": 0.24 }
+]
